@@ -43,6 +43,18 @@ Agentic AI/
 - **Audio**: Sounddevice, Pycaw, Silero-VAD
 - **System**: Pillow (Screenshots), ddgs (Web Search)
 
+## 📋 Prerequisites
+
+Before you begin, ensure you have the following installed and configured:
+
+1.  **Ollama**: [Download Ollama](https://ollama.com/download) (Required for the local "brain").
+    - After installing, run this in your terminal to get the default model:
+      ```bash
+      ollama pull qwen2.5:7b
+      ```
+2.  **Picovoice Access Key**: [Get a free key here](https://console.picovoice.ai/) (Required for wake-word detection).
+3.  **Python 3.11+**: [Download Python](https://www.python.org/downloads/).
+
 ## 🔧 Installation
 
 1. **Clone the Repo**:
