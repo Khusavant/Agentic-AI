@@ -1,0 +1,148 @@
+# ✅ Voice Assistant — Audit Fix Walkthrough
+
+All **9 issues** from the project audit have been resolved. The main conversation flow (`wake word → record → transcribe → LLM → speak`) is fully intact.
+
+---
+
+## Files Changed
+
+### 1. [src/core/assistant.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/core/assistant.py) — 🔴 Critical Bug Fix
+**Issue:** If `agent.handle()` raised an exception, [add_user_message()](file:///d:/Voice%20Assistant/Agentic%20AI/src/brain/memory.py#9-11) was never called → context drift on next turn.
+
+**Fix:** Moved both memory writes into a `finally` block so they **always execute**, even on error.
+
+```diff
++ response = None
+  try:
+      response = self.agent.handle(user_text, self.memory)
+  except Exception as e:
+      response = f"Something went wrong: {str(e)}"
++ finally:
++     self.memory.add_user_message(user_text)
++     if response is not None:
++         self.memory.add_assistant_message(response)
+- self.memory.add_user_message(user_text)   # ← was here, skipped on exception
+- self.memory.add_assistant_message(response)
+```
+
+---
+
+### 2. [src/agent/tools.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/agent/tools.py) — 🔴 Critical Bug Fix (set_volume)
+**Issue:** [set_volume](file:///d:/Voice%20Assistant/Agentic%20AI/src/agent/tools.py#182-203) used 51 virtual keypresses to reset to 0% then step up — unreliable, noisy, and inaccurate.
+
+**Fix:** Replaced with `pycaw` (already in [requirements.txt](file:///d:/Voice%20Assistant/Agentic%20AI/requirements.txt)), which sets the exact Windows WASAPI master volume level instantly.
+
+```diff
+- def _vk_press(vk_code): ...  # removed entirely
+  def set_volume(level: str) -> str:
++     from pycaw.pycaw import AudioUtilities, IAudioEndpointVolume
++     from comtypes import CLSCTX_ALL
++     level_int = max(0, min(100, int(float(level))))
++     devices = AudioUtilities.GetSpeakers()
++     interface = devices.Activate(IAudioEndpointVolume._iid_, CLSCTX_ALL, None)
++     volume = interface.QueryInterface(IAudioEndpointVolume)
++     volume.SetMasterVolumeLevelScalar(level_int / 100.0, None)
+```
+
+---
+
+### 3. [src/utils/helpers.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/utils/helpers.py) — 🟠 Medium Bug Fix
+**Issue:** [clean_command](file:///d:/Voice%20Assistant/Agentic%20AI/src/utils/helpers.py#21-29) lowercased the entire text — notes saved via voice lost capitalisation, proper nouns were mangled.
+
+**Fix:** Removed the `text.lower()` call. Filler words are now matched using a **pre-compiled case-insensitive regex** that strips only the filler, leaving case of the rest intact.
+
+```diff
+  def clean_command(text: str) -> str:
+-     text = text.lower()           # ← was mangling everything
++     text = _FILLER_RE.sub("", text)   # case-insensitive, case-preserving
+      return re.sub(r"\s+", " ", text).strip()
+```
+
+---
+
+### 4. [src/brain/llm_engine.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/brain/llm_engine.py) — 🟡 Warning Fix
+**Issue:** `options={"timeout": 60}` was passed to the model runtime, not the HTTP layer — silently ignored. Ollama could hang forever.
+
+**Fix:** Created a dedicated `ollama.Client(timeout=60)` which correctly applies the timeout to the HTTP request.
+
+```diff
++ _client = ollama.Client(timeout=_OLLAMA_TIMEOUT)
+  response = _client.chat(model=OLLAMA_MODEL, messages=messages)
+- response = ollama.chat(..., options={"timeout": _OLLAMA_TIMEOUT})  # was ignored
+```
+
+---
+
+### 5. [src/brain/memory.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/brain/memory.py) — 🟡 Warning Fix
+**Issue:** `self.history` grew forever — after a long session the LLM context window would overflow silently.
+
+**Fix:** Added `MAX_HISTORY = 20` (10 turns). [get_history()](file:///d:/Voice%20Assistant/Agentic%20AI/src/brain/memory.py#15-18) now slices to the last 20 messages.
+
+```diff
++ MAX_HISTORY = 20
+  def get_history(self):
+-     return self.history
++     return self.history[-MAX_HISTORY:]
+```
+
+---
+
+### 6. [src/audio/recorder.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/audio/recorder.py) — 🟡 Warning Fix ×2
+**Issue 1:** `recordings/` directory not created on fresh clone → `sf.write()` would crash.  
+**Issue 2:** `MAX_SECONDS = 5` was too tight — slow speakers got cut off.
+
+**Fix:**
+```diff
++ import os
++ os.makedirs("recordings", exist_ok=True)
+- MAX_SECONDS = 5
++ MAX_SECONDS = 10
+```
+
+---
+
+### 7. [src/audio/text_to_speech.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/audio/text_to_speech.py) — 🟡 Warning Fix
+**Issue:** TTS could silently time out after 30s — user would hear nothing with no indication.
+
+**Fix:**
+```diff
+  thread.join(timeout=30)
++ if thread.is_alive():
++     print("⚠️  TTS timed out — response was not spoken.")
+```
+
+---
+
+### 8. [requirements.txt](file:///d:/Voice%20Assistant/Agentic%20AI/requirements.txt) — 🟡 Warning Fix
+**Issue:** Listed `duckduckgo-search` but [tools.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/agent/tools.py) imports from `ddgs` (the current package name).
+
+**Fix:**
+```diff
+- duckduckgo-search
++ ddgs
+```
+
+---
+
+### 9. [.gitignore](file:///d:/Voice%20Assistant/Agentic%20AI/.gitignore) — ✅ Already Safe
+[.env](file:///d:/Voice%20Assistant/Agentic%20AI/.env) was already listed in [.gitignore](file:///d:/Voice%20Assistant/Agentic%20AI/.gitignore) — no change needed.
+
+---
+
+## Flow Verification
+
+The full pipeline remains unchanged:
+
+```
+main.py
+  └─ WakeWordDetector.wait_for_wake_word()   ← wake_word.py (unchanged)
+  └─ record_audio()                          ← recorder.py  (timeout: 5s→10s, dir guard added)
+  └─ transcribe_audio()                      ← speech_to_text.py (unchanged)
+  └─ Assistant.process()                     ← assistant.py (memory now in finally)
+       └─ AgentController.handle()           ← agent_controller.py (unchanged)
+            └─ generate_response()           ← llm_engine.py (HTTP timeout fixed)
+            └─ tool dispatch                 ← tools.py (set_volume fixed)
+       └─ speak()                            ← text_to_speech.py (timeout warning added)
+```
+
+No imports were changed in [main.py](file:///d:/Voice%20Assistant/Agentic%20AI/main.py), [agent_controller.py](file:///d:/Voice%20Assistant/Agentic%20AI/src/agent/agent_controller.py), or the audio pipeline — **full backward compatibility maintained**.
