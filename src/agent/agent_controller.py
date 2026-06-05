@@ -3,9 +3,9 @@ import re
 
 from src.agent.tools import (
     open_app, open_website, close_app,
-    search_web, get_weather, set_volume, create_note,
+    search_web, search_youtube, get_weather, set_volume, create_note,
     get_time, get_date,
-    read_notes, set_reminder, screenshot,
+    read_notes, read_emails, set_reminder, screenshot,
     clipboard_read, clipboard_write,
 )
 from src.brain.llm_engine import generate_response
@@ -33,12 +33,14 @@ _TOOL_TABLE = {
     # Productivity
     "create_note":     create_note,
     "read_notes":      read_notes,
+    "read_emails":     read_emails,
     "set_reminder":    set_reminder,
     # Utility
     "clipboard_read":  clipboard_read,
     "clipboard_write": clipboard_write,
     # Search
     "search_web":      search_web,
+    "search_youtube":  search_youtube,
     "get_weather":     get_weather,
 }
 
@@ -77,8 +79,8 @@ def _extract_json(text: str) -> list[dict] | None:
         res = _parse(match_array.group())
         if res: return res
 
-    # 4. Regex-find single JSON object {...}
-    match_obj = re.search(r"\{.*?\}", text, re.DOTALL)
+    # 4. Regex-find single JSON object {...} — use GREEDY match to capture nested braces
+    match_obj = re.search(r"\{.*\}", text, re.DOTALL)
     if match_obj:
         res = _parse(match_obj.group())
         if res: return res
@@ -164,9 +166,10 @@ class AgentController:
         pending = self._pending_action
         self._pending_action = None
 
-        response_lower = user_text.lower().strip()
-
-        if any(word in response_lower for word in _CONFIRM_YES):
+        # Use word-set intersection to avoid substring false positives
+        # e.g. "ok" matching inside "book", or "no" inside "I know"
+        response_words = set(user_text.lower().strip().split())
+        if response_words & _CONFIRM_YES:
             tool = pending["tool"]
             arg  = pending["argument"]
             logger.info(f"Confirmed execution of {tool!r} with arg={arg!r}")

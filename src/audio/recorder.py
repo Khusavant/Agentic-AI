@@ -5,6 +5,7 @@ import numpy as np
 import torch
 import threading
 from collections import deque
+from typing import Optional
 from silero_vad import load_silero_vad, VADIterator
 
 from src.utils.logger import get_logger
@@ -14,10 +15,12 @@ logger = get_logger(__name__)
 # ── Constants ──────────────────────────────────────────────────────────────────
 SAMPLE_RATE    = 16000
 FRAME_SIZE     = 512       # VADIterator requires exactly 512 samples @ 16 kHz (32 ms)
-OUTPUT_FILE    = "recordings/input.wav"
+# Anchor recordings dir to the project root (two levels up from src/audio/)
+_PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUTPUT_FILE   = os.path.join(_PROJECT_ROOT, "recordings", "input.wav")
 
 # Ensure recordings directory exists (safe on repeated calls)
-os.makedirs("recordings", exist_ok=True)
+os.makedirs(os.path.join(_PROJECT_ROOT, "recordings"), exist_ok=True)
 
 SILENCE_MS     = 1500      # ms of silence before "user finished speaking"
 SPEECH_PAD_MS  = 80        # ms padding around speech onset/offset
@@ -32,7 +35,7 @@ MIN_SPEECH_SEC = 0.5       # recordings shorter than 0.5 s are almost certainly 
 _vad_model = load_silero_vad()
 
 
-def record_audio() -> str | None:
+def record_audio() -> Optional[str]:
     """
     Stream the microphone continuously at 32 ms frames.
     Recording begins the instant speech is detected and stops exactly
@@ -83,14 +86,23 @@ def record_audio() -> str | None:
             speech_frames.append(chunk)
 
     # Open a continuous InputStream — callback fires every FRAME_SIZE samples
-    with sd.InputStream(
+    stream = sd.InputStream(
         samplerate=SAMPLE_RATE,
         channels=1,
         dtype="float32",
         blocksize=FRAME_SIZE,
         callback=_callback,
-    ):
+    )
+    
+    try:
+        stream.start()
         timed_out = not done.wait(timeout=MAX_SECONDS)
+    finally:
+        try:
+            stream.stop()
+            stream.close()
+        except Exception as e:
+            logger.error(f"Error closing recording stream: {e}")
 
     # Reset VAD state for the next call
     vad.reset_states()

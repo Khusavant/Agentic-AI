@@ -26,13 +26,13 @@ torch==2.10.0
 tqdm==4.67.3
 typing_extensions==4.15.0
 urllib3==2.6.3
-pycaw
-comtypes
-ddgs
+duckduckgo-search
 noisereduce
-ollama
-pvporcupine
-pyttsx3
 silero-vad
 soundfile
 Pillow
+edge-tts
+pygame
+openwakeword
+pycaw; sys_platform == "win32"
+comtypes; sys_platform == "win32"

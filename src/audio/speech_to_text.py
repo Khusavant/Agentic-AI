@@ -4,6 +4,7 @@ import soundfile as sf
 import tempfile
 import os
 import time as _time
+from typing import Optional
 
 from src.utils.helpers import clean_command
 from src.utils.logger import get_logger
@@ -15,7 +16,7 @@ logger = get_logger(__name__)
 model = WhisperModel("small", device="cpu", compute_type="int8")
 
 
-def transcribe_audio(audio_path: str) -> str | None:
+def transcribe_audio(audio_path: str) -> Optional[str]:
     """
     Transcribe a WAV file to text using faster-whisper (CTranslate2 backend).
 

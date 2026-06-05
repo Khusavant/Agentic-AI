@@ -5,9 +5,9 @@ import requests
 from datetime import datetime
 
 
-# ── ddgs (formerly duckduckgo-search) — soft-import ─────────────────────────
+# ── duckduckgo-search — soft-import ─────────────────────────
 try:
-    from ddgs import DDGS
+    from duckduckgo_search import DDGS
     _DDG_AVAILABLE = True
 except ImportError:
     _DDG_AVAILABLE = False
@@ -20,79 +20,86 @@ _KNOWN_TLDS = {
 }
 
 
-# ── Known-apps table — maps spoken/common names to their real Windows commands ─
-# UWP / Microsoft Store apps can't be launched via os.startfile or PATH;
-# they require "explorer.exe shell:AppsFolder\<PackageFamilyName>!<AppId>"
-_KNOWN_APPS: dict[str, list[str]] = {
-    # Media & Entertainment
-    "spotify":        ["explorer.exe", "shell:AppsFolder\\SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify"],
-    "netflix":        ["explorer.exe", "shell:AppsFolder\\4DF9E0F8.Netflix_mcm4njqhnhss8!Netflix"],
-    "whatsapp":       ["explorer.exe", "shell:AppsFolder\\5319275A.WhatsAppDesktop_cv1g1gvanyjgm!WhatsAppDesktop"],
-    "prime video":    ["explorer.exe", "shell:AppsFolder\\AmazonVideo.PrimeVideo_pwbj9vvecjh7j!AmazonVideo"],
-    # Microsoft built-ins
-    "calculator":     ["explorer.exe", "shell:AppsFolder\\Microsoft.WindowsCalculator_8wekyb3d8bbwe!App"],
-    "calendar":       ["explorer.exe", "shell:AppsFolder\\microsoft.windowscommunicationsapps_8wekyb3d8bbwe!microsoft.windowslive.calendar"],
-    "mail":           ["explorer.exe", "shell:AppsFolder\\microsoft.windowscommunicationsapps_8wekyb3d8bbwe!microsoft.windowslive.mail"],
-    "teams":          ["explorer.exe", "shell:AppsFolder\\MSTeams_8wekyb3d8bbwe!MSTeams"],
-    "store":          ["explorer.exe", "shell:AppsFolder\\Microsoft.WindowsStore_8wekyb3d8bbwe!App"],
-    "settings":       ["explorer.exe", "ms-settings:"],
-    "task manager":   ["taskmgr.exe"],
-    "file explorer":  ["explorer.exe"],
-    "explorer":       ["explorer.exe"],
-    # Common executables (spoken name ≠ binary name)
-    "chrome":         ["chrome.exe"],
-    "google chrome":  ["chrome.exe"],
-    "firefox":        ["firefox.exe"],
-    "edge":           ["msedge.exe"],
-    "vs code":        ["code.exe"],
-    "visual studio code": ["code.exe"],
-    "notepad":        ["notepad.exe"],
-    "paint":          ["mspaint.exe"],
-    "word":           ["WINWORD.EXE"],
-    "excel":          ["EXCEL.EXE"],
-    "powerpoint":     ["POWERPNT.EXE"],
-    "vlc":            ["vlc.exe"],
-    "discord":        ["discord.exe"],
-    "telegram":       ["telegram.exe"],
-}
-
+from src.utils.app_registry import get_app_command
 
 def open_app(app_name: str) -> str:
     """
-    Open any application on Windows using a 3-stage strategy:
-      1. Look up the spoken name in the known-apps table (handles UWP / Store apps)
-      2. Try os.startfile  — works for anything with a registered file association
-      3. Fallback: subprocess PATH lookup — finds CLI tools like 'code', 'git', etc.
+    Open any application on Windows or Linux using a multi-stage strategy.
     """
+    import sys
+    import shutil
+    import os
+    import subprocess
     key = app_name.strip().lower()
 
-    # 1️⃣ Known-apps lookup — handles UWP / Store apps and name-alias mappings
-    cmd = _KNOWN_APPS.get(key)
-    if cmd:
+    if sys.platform == "win32":
+        # 1️⃣ Known-apps lookup
+        cmd = get_app_command(key, sys.platform)
+        if cmd:
+            # If it's not a UWP shell command, verify the executable exists
+            if cmd[0].lower() != "explorer.exe" and not shutil.which(cmd[0]):
+                return f"App '{app_name}' is not installed on your system. Should I open the website version instead?"
+            try:
+                subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                return f"Opening {app_name}"
+            except Exception:
+                pass
+
+        # 2️⃣ Try os.startfile
         try:
-            subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            os.startfile(app_name.strip())
             return f"Opening {app_name}"
-        except Exception:
-            pass   # fall through to startfile
+        except (FileNotFoundError, OSError, AttributeError):
+            pass
 
-    # 2️⃣ Try os.startfile — works for installed apps with file associations
-    try:
-        os.startfile(app_name.strip())
-        return f"Opening {app_name}"
-    except (FileNotFoundError, OSError):
-        pass
+        # 3️⃣ Fallback: subprocess PATH lookup
+        if shutil.which(app_name.strip()):
+            try:
+                subprocess.Popen(
+                    [app_name.strip()],
+                    shell=False,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL
+                )
+                return f"Opening {app_name}"
+            except Exception as e:
+                return f"Could not open {app_name}: {e}"
+        else:
+            return f"App '{app_name}' does not appear to be installed on your system. Should I open the website version instead?"
+    else:
+        # Linux
+        cmd = get_app_command(key, sys.platform)
+        if cmd:
+            if not shutil.which(cmd[0]):
+                return f"App '{app_name}' is not installed on your system. Should I open the website version instead?"
+            try:
+                subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                return f"Opening {app_name}"
+            except Exception:
+                pass
 
-    # 3️⃣ Fallback: subprocess PATH lookup — shell=False prevents injection
-    try:
-        subprocess.Popen(
-            [app_name.strip()],
-            shell=False,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL
-        )
-        return f"Opening {app_name}"
-    except Exception as e:
-        return f"Could not open {app_name}: {e}"
+        # Fallback 1: xdg-open for existing paths
+        if os.path.exists(app_name.strip()):
+            try:
+                subprocess.Popen(["xdg-open", app_name.strip()], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                return f"Opening {app_name}"
+            except Exception:
+                pass
+
+        # Fallback 2: Direct path/command run
+        if shutil.which(app_name.strip()):
+            try:
+                subprocess.Popen(
+                    [app_name.strip()],
+                    shell=False,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL
+                )
+                return f"Opening {app_name}"
+            except Exception as e:
+                return f"Could not open {app_name}: {e}"
+        else:
+            return f"App '{app_name}' does not appear to be installed on your system. Should I open the website version instead?"
 
 
 
@@ -126,28 +133,47 @@ def open_website(site: str) -> str:
 
 def close_app(app_name: str) -> str:
     """
-    Terminate a running application on Windows using taskkill.
-    Accepts the app name with or without the .exe extension.
+    Terminate a running application. Supports Windows (taskkill) and Linux (pkill/killall).
     """
+    import sys
     app_name = app_name.strip()
 
-    # Normalise: ensure it ends with .exe for taskkill
-    process = app_name if app_name.lower().endswith(".exe") else f"{app_name}.exe"
+    if sys.platform == "win32":
+        process = app_name if app_name.lower().endswith(".exe") else f"{app_name}.exe"
+        try:
+            result = subprocess.run(
+                ["taskkill", "/im", process, "/f"],
+                capture_output=True,
+                text=True
+            )
+            if result.returncode == 0:
+                return f"Closing {app_name}"
+            else:
+                error = result.stderr.strip() or result.stdout.strip()
+                return f"Could not close {app_name}: {error}"
+        except Exception as e:
+            return f"Could not close {app_name}: {e}"
+    else:
+        # Linux - try pkill -f, then fallback to killall
+        try:
+            # Map common names to actual processes if defined in known apps
+            cmd_list = get_app_command(app_name.lower(), sys.platform)
+            process_name = cmd_list[0] if cmd_list else app_name
 
-    try:
-        result = subprocess.run(
-            ["taskkill", "/im", process, "/f"],
-            capture_output=True,
-            text=True
-        )
-        if result.returncode == 0:
-            return f"Closing {app_name}"
-        else:
-            # taskkill prints its own error — surface it concisely
+            # Try pkill -f first (matches full process name/command line)
+            result = subprocess.run(["pkill", "-f", process_name], capture_output=True, text=True)
+            if result.returncode == 0:
+                return f"Closing {app_name}"
+
+            # Fallback to killall
+            result = subprocess.run(["killall", process_name], capture_output=True, text=True)
+            if result.returncode == 0:
+                return f"Closing {app_name}"
+
             error = result.stderr.strip() or result.stdout.strip()
-            return f"Could not close {app_name}: {error}"
-    except Exception as e:
-        return f"Could not close {app_name}: {e}"
+            return f"Could not close {app_name}: {error or 'process not found'}"
+        except Exception as e:
+            return f"Could not close {app_name}: {e}"
 
 
 # ── New tools ─────────────────────────────────────────────────────────────────
@@ -166,6 +192,21 @@ def search_web(query: str) -> str:
         return f"No search results found for '{query}'."
     except Exception as e:
         return f"Search failed: {e}"
+
+
+def search_youtube(query: str) -> str:
+    """Open YouTube with a specific search query."""
+    import urllib.parse
+    query = query.strip()
+    encoded_query = urllib.parse.quote_plus(query)
+    url = f"https://www.youtube.com/results?search_query={encoded_query}"
+    
+    try:
+        webbrowser.open(url)
+        return f"Searching YouTube for {query}"
+    except Exception as e:
+        return f"Could not search YouTube: {e}"
+
 
 
 def get_weather(city: str) -> str:
@@ -228,28 +269,72 @@ def get_weather(city: str) -> str:
 
 def set_volume(level: str) -> str:
     """
-    Set the Windows master volume precisely using pycaw (WASAPI/COM).
-    Handles both old pycaw (GetSpeakers returns IMMDevice COM pointer with .Activate())
-    and new pycaw (returns AudioDevice wrapper — use ._dev to reach the COM pointer).
+    Set master volume. Supports Windows (via pycaw) and Linux (via wpctl/pactl/amixer).
     """
+    import sys
+    import subprocess
+
     try:
-        from pycaw.pycaw import AudioUtilities, IAudioEndpointVolume
-        from comtypes import CLSCTX_ALL
-
         level_int = max(0, min(100, int(float(level))))
+    except (ValueError, TypeError):
+        return f"Invalid volume level: {level}"
 
-        speakers = AudioUtilities.GetSpeakers()
+    if sys.platform == "win32":
+        try:
+            from pycaw.pycaw import AudioUtilities, IAudioEndpointVolume
+            from comtypes import CLSCTX_ALL
 
-        # Newer pycaw wraps the COM pointer → use ._dev; older exposes .Activate directly
-        com_device = speakers._dev if hasattr(speakers, "_dev") else speakers
-        interface  = com_device.Activate(IAudioEndpointVolume._iid_, CLSCTX_ALL, None)
-        volume     = interface.QueryInterface(IAudioEndpointVolume)
-        volume.SetMasterVolumeLevelScalar(level_int / 100.0, None)
+            speakers = AudioUtilities.GetSpeakers()
+            # Newer pycaw wraps the COM pointer → use ._dev; older exposes .Activate directly
+            com_device = speakers._dev if hasattr(speakers, "_dev") else speakers
+            interface  = com_device.Activate(IAudioEndpointVolume._iid_, CLSCTX_ALL, None)
+            volume     = interface.QueryInterface(IAudioEndpointVolume)
+            volume.SetMasterVolumeLevelScalar(level_int / 100.0, None)
 
-        return f"Volume set to {level_int}%."
+            return f"Volume set to {level_int}%."
+        except Exception as e:
+            return f"Could not set volume: {e}"
+    else:
+        # Linux audio systems support (wpctl, pactl, amixer)
+        errors = []
+        try:
+            # Modern default (PipeWire)
+            level_float = level_int / 100.0
+            result = subprocess.run(
+                ["wpctl", "set-volume", "@DEFAULT_AUDIO_SINK@", f"{level_float}"],
+                capture_output=True, text=True
+            )
+            if result.returncode == 0:
+                return f"Volume set to {level_int}%."
+            errors.append(f"wpctl: {result.stderr.strip()}")
+        except Exception as e:
+            errors.append(f"wpctl failed: {e}")
 
-    except Exception as e:
-        return f"Could not set volume: {e}"
+        try:
+            # PulseAudio fallback
+            result = subprocess.run(
+                ["pactl", "set-sink-volume", "@DEFAULT_SINK@", f"{level_int}%"],
+                capture_output=True, text=True
+            )
+            if result.returncode == 0:
+                return f"Volume set to {level_int}%."
+            errors.append(f"pactl: {result.stderr.strip()}")
+        except Exception as e:
+            errors.append(f"pactl failed: {e}")
+
+        try:
+            # ALSA fallback
+            result = subprocess.run(
+                ["amixer", "set", "Master", f"{level_int}%"],
+                capture_output=True, text=True
+            )
+            if result.returncode == 0:
+                return f"Volume set to {level_int}%."
+            errors.append(f"amixer: {result.stderr.strip()}")
+        except Exception as e:
+            errors.append(f"amixer failed: {e}")
+
+        return f"Could not set volume. Details: {', '.join(errors)}"
 
 
 def create_note(text: str) -> str:
@@ -341,6 +426,64 @@ def read_notes(_: str = "") -> str:
         return f"Could not read notes: {e}"
 
 
+def read_emails(_: str = "") -> str:
+    """Connect via IMAP to read the 3 most recent unread emails."""
+    import imaplib
+    import email
+    from email.header import decode_header
+    
+    email_user = os.getenv("EMAIL_ADDRESS")
+    email_pass = os.getenv("EMAIL_PASSWORD")
+    
+    if not email_user or not email_pass:
+        return "I cannot check your email. Please add EMAIL_ADDRESS and EMAIL_PASSWORD to your .env file."
+        
+    try:
+        # Connect to Gmail's IMAP server (works for most Google accounts)
+        # For non-Gmail, you'd need to adapt imap.gmail.com
+        mail = imaplib.IMAP4_SSL("imap.gmail.com")
+        mail.login(email_user, email_pass)
+        mail.select("inbox")
+
+        # Search for all unread emails
+        status, messages = mail.search(None, "UNSEEN")
+        if status != "OK":
+            return "Could not retrieve emails from inbox."
+            
+        email_ids = messages[0].split()
+        if not email_ids:
+            return "You have no unread emails."
+            
+        # Get the latest 3
+        latest_ids = email_ids[-3:]
+        latest_ids.reverse() # newest first
+        
+        results = []
+        for e_id in latest_ids:
+            res, msg_data = mail.fetch(e_id, "(RFC822)")
+            for response_part in msg_data:
+                if isinstance(response_part, tuple):
+                    msg = email.message_from_bytes(response_part[1])
+                    
+                    # Decode Subject
+                    subject, encoding = decode_header(msg["Subject"])[0]
+                    if isinstance(subject, bytes):
+                        subject = subject.decode(encoding if encoding else "utf-8", errors="ignore")
+                        
+                    # Decode Sender
+                    from_header, from_encoding = decode_header(msg.get("From"))[0]
+                    if isinstance(from_header, bytes):
+                        from_header = from_header.decode(from_encoding if from_encoding else "utf-8", errors="ignore")
+                        
+                    results.append(f"From {from_header}: {subject}")
+
+        mail.logout()
+        return "Your latest unread emails are: " + " | ".join(results)
+        
+    except Exception as e:
+        return f"Failed to check emails: {e}"
+
+
 def set_reminder(text: str) -> str:
     """
     Set a session-based reminder. The reminder will speak after the delay.
@@ -400,33 +543,94 @@ def screenshot(_: str = "") -> str:
 
 
 def clipboard_read(_: str = "") -> str:
-    """Read the current text content of the Windows clipboard."""
+    """Read the current text content of the clipboard."""
+    import sys
     try:
-        result = subprocess.run(
-            ["powershell", "-Command", "Get-Clipboard"],
-            capture_output=True, text=True, timeout=5
-        )
-        text = result.stdout.strip()
-        if not text:
-            return "Clipboard is empty."
-        preview = text[:200]
-        return f"Clipboard contains: {preview}"
+        if sys.platform == "win32":
+            result = subprocess.run(
+                ["powershell", "-Command", "Get-Clipboard"],
+                capture_output=True, text=True, timeout=5
+            )
+            text = result.stdout.strip()
+            if not text:
+                return "Clipboard is empty."
+            preview = text[:200]
+            return f"Clipboard contains: {preview}"
+        else:
+            # Linux xclip
+            try:
+                result = subprocess.run(
+                    ["xclip", "-selection", "clipboard", "-o"],
+                    capture_output=True, text=True, timeout=5
+                )
+                if result.returncode == 0:
+                    text = result.stdout.strip()
+                    if not text:
+                        return "Clipboard is empty."
+                    return f"Clipboard contains: {text[:200]}"
+            except Exception:
+                pass
+
+            # Linux xsel fallback
+            try:
+                result = subprocess.run(
+                    ["xsel", "--clipboard", "--output"],
+                    capture_output=True, text=True, timeout=5
+                )
+                if result.returncode == 0:
+                    text = result.stdout.strip()
+                    if not text:
+                        return "Clipboard is empty."
+                    return f"Clipboard contains: {text[:200]}"
+            except Exception:
+                pass
+
+            return "Could not read clipboard. Please install 'xclip' or 'xsel' on Linux."
     except Exception as e:
         return f"Could not read clipboard: {e}"
 
 
 def clipboard_write(text: str) -> str:
-    """Write text to the Windows clipboard."""
+    """Write text to the clipboard."""
+    import sys
     try:
         content = text.strip()
         if not content:
             return "Nothing to copy — text was empty."
 
-        subprocess.run(
-            ["powershell", "-Command", f"Set-Clipboard -Value '{content}'"],
-            capture_output=True, text=True, timeout=5
-        )
-        return f"Copied to clipboard: {content[:80]}"
+        if sys.platform == "win32":
+            # Using single quotes inside powershell is risky if content contains quotes, but we preserve original logic.
+            # Escaping single quotes for PowerShell: double them up.
+            escaped_content = content.replace("'", "''")
+            subprocess.run(
+                ["powershell", "-Command", f"Set-Clipboard -Value '{escaped_content}'"],
+                capture_output=True, text=True, timeout=5
+            )
+            return f"Copied to clipboard: {content[:80]}"
+        else:
+            # Linux xclip
+            try:
+                result = subprocess.run(
+                    ["xclip", "-selection", "clipboard"],
+                    input=content, capture_output=True, text=True, timeout=5
+                )
+                if result.returncode == 0:
+                    return f"Copied to clipboard: {content[:80]}"
+            except Exception:
+                pass
+
+            # Linux xsel fallback
+            try:
+                result = subprocess.run(
+                    ["xsel", "--clipboard", "--input"],
+                    input=content, capture_output=True, text=True, timeout=5
+                )
+                if result.returncode == 0:
+                    return f"Copied to clipboard: {content[:80]}"
+            except Exception:
+                pass
+
+            return "Could not write to clipboard. Please install 'xclip' or 'xsel' on Linux."
     except Exception as e:
         return f"Could not write to clipboard: {e}"
 

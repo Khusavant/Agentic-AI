@@ -1,760 +1,399 @@
-[2026-03-12 05:09:02] [DEBUG] comtypes.client._managing: Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
-[2026-03-12 05:09:02] [DEBUG] comtypes.client._managing: Final result is <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad7490 at 1bfde0e2ed0>
-[2026-03-12 05:09:02] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IDispatch) ptr=0x1bfe4ad7490 at 1bfde0e2c50>
-[2026-03-12 05:09:02] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeInfo) ptr=0x1bfe42c4530 at 1bfde0e1cd0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeLib) ptr=0x1bfd2c49940 at 1bfde0e2fd0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IDispatch) ptr=0x1bfe4ad7490 at 1bfde0e3050>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IEnumVARIANT) ptr=0x1bfe4adaa40 at 1bfde0e29d0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectTokens) ptr=0x1bfe4ad3580 at 1bfde0e19d0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad7490 at 1bfde0e2ed0>
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._managing: wrap_outparam(<POINTER(ISpeechObjectToken) ptr=0x1bfe4ad6f80 at 1bfde0e2ed0>)
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad6f80 at 1bfde0e2ed0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._managing: wrap_outparam(<POINTER(IDispatch) ptr=0x1bfe4ad7640 at 1bfde0e1bd0>)
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._managing: GetBestInterface(<POINTER(IDispatch) ptr=0x1bfe4ad7640 at 1bfde0e1bd0>)
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._managing: Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._managing: Does NOT implement IProvideClassInfo/IProvideClassInfo2
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe42c4530 at 1bfde0e14d0>
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._managing: Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe4ad7640 at 1bfde0e2e50>
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._generate: GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._managing: Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
-[2026-03-12 05:09:03] [DEBUG] comtypes.client._managing: Final result is <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad7640 at 1bfde0e14d0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IDispatch) ptr=0x1bfe4ad7640 at 1bfde0e1ad0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeInfo) ptr=0x1bfe42c4530 at 1bfde0e24d0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeLib) ptr=0x1bfd2c49940 at 1bfde0e2e50>
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IDispatch) ptr=0x1bfe4ad7640 at 1bfde0e1bd0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_VoiceChange called
-[2026-03-12 05:09:03] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad7640 at 1bfde0e14d0>
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Sentence called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:03] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:03] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:04] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:04] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Sentence called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:05] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:05] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:06] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:06] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:07] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:07] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:08] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:08] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:09] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.AddRef() -> 2
-[2026-03-12 05:09:09] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 1
-[2026-03-12 05:09:09] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechVoice) ptr=0x1bfe4ac67c0 at 1bfde0e1a50>
-[2026-03-12 05:09:09] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>.Release() -> 0
-[2026-03-12 05:09:09] [DEBUG] comtypes._comobject: 0 active COM objects: Removed <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB090>
-[2026-03-12 05:09:09] [DEBUG] comtypes._comobject: Remaining: []
-[2026-03-12 05:09:09] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IConnectionPoint) ptr=0x1bfe4ac67c8 at 1bfde0e18d0>
-[2026-03-12 05:09:10] [INFO] src.audio.recorder: 🎤 Speak now...
-[2026-03-12 05:09:14] [INFO] src.audio.recorder: ✅ Recording saved (3.6s)
-[2026-03-12 05:09:14] [INFO] faster_whisper: Processing audio with duration 00:03.584
-[2026-03-12 05:09:14] [DEBUG] faster_whisper: Processing segment at 00:00.000
-[2026-03-12 05:09:16] [DEBUG] src.audio.speech_to_text: Whisper latency: 2.32s
-[2026-03-12 05:09:16] [DEBUG] src.audio.speech_to_text: Transcription: 'open that gamer?'
-[2026-03-12 05:09:16] [INFO] src.core.assistant: User: open that gamer?
-[2026-03-12 05:09:16] [DEBUG] src.brain.llm_engine: LLM request — model=qwen2.5:7b, history_len=14
-[2026-03-12 05:09:16] [DEBUG] httpcore.connection: close.started
-[2026-03-12 05:09:16] [DEBUG] httpcore.connection: close.complete
-[2026-03-12 05:09:16] [DEBUG] httpcore.connection: connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=60 socket_options=None
-[2026-03-12 05:09:16] [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001BFDE0FB890>
-[2026-03-12 05:09:16] [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'POST']>
-[2026-03-12 05:09:16] [DEBUG] httpcore.http11: send_request_headers.complete
-[2026-03-12 05:09:16] [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'POST']>
-[2026-03-12 05:09:16] [DEBUG] httpcore.http11: send_request_body.complete
-[2026-03-12 05:09:16] [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'POST']>
-[2026-03-12 05:09:19] [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Wed, 11 Mar 2026 23:39:19 GMT'), (b'Content-Length', b'335')])
-[2026-03-12 05:09:19] [INFO] httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
-[2026-03-12 05:09:19] [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'POST']>
-[2026-03-12 05:09:19] [DEBUG] httpcore.http11: receive_response_body.complete
-[2026-03-12 05:09:19] [DEBUG] httpcore.http11: response_closed.started
-[2026-03-12 05:09:19] [DEBUG] httpcore.http11: response_closed.complete
-[2026-03-12 05:09:19] [DEBUG] src.brain.llm_engine: LLM response: 'Opening YouTube channel: thatgamerfaq'
-[2026-03-12 05:09:19] [INFO] src.core.assistant: Assistant: Opening YouTube channel: thatgamerfaq
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._create: SAPI.SPVoice -> {96749377-3391-11D2-9EE3-00C04F797396}
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._create: CoCreateInstance({96749377-3391-11D2-9EE3-00C04F797396}, clsctx=None, interface=None)
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: GetBestInterface(<POINTER(IUnknown) ptr=0x1bfe4ac6780 at 1bfde0e2ad0>)
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Does implement IProvideClassInfo
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Default interface is {269316D8-57BD-11D2-9EEE-00C04F797396}
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe4ac67c0 at 1bfde0e12d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._generate: GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechVoice'>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Final result is <POINTER(ISpeechVoice) ptr=0x1bfe4ac67c0 at 1bfde0e18d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IProvideClassInfo) ptr=0x1bfe4ac67e0 at 1bfde0e2cd0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeInfo) ptr=0x1bfe42c4428 at 1bfde0e3250>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeInfo) ptr=0x1bfe42c4480 at 1bfde0e2f50>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeLib) ptr=0x1bfd2c49940 at 1bfde0e12d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe4ac6780 at 1bfde0e2ad0>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._events: <POINTER(ISpeechVoice) ptr=0x1bfe4ac67c0 at 1bfde0e18d0> using sinkinterface from clsid <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4._ISpeechVoiceEvents'>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IProvideClassInfo2) ptr=0x1bfe4ac67e0 at 1bfde0e2ad0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>: _ISpeechVoiceEvents.VoiceChange not implemented
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>: _ISpeechVoiceEvents.Bookmark not implemented
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>: _ISpeechVoiceEvents.Sentence not implemented
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>: _ISpeechVoiceEvents.Phoneme not implemented
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>: _ISpeechVoiceEvents.Viseme not implemented
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>: _ISpeechVoiceEvents.AudioLevel not implemented
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>: _ISpeechVoiceEvents.EnginePrivate not implemented
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._events: Start advise <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4._ISpeechVoiceEvents'>
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.QueryInterface({A372ACD1-3BEF-4BBD-8FFB-CB3E2B416AF8}) -> S_OK
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: 1 active COM objects: Added   <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IConnectionPointContainer) ptr=0x1bfe4ac67e8 at 1bfde0e3250>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: wrap_outparam(<POINTER(ISpeechObjectToken) ptr=0x1bfe4ad77f0 at 1bfde0e3250>)
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad77f0 at 1bfde0e3250>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: wrap_outparam(<POINTER(ISpeechObjectTokens) ptr=0x1bfe4ad3480 at 1bfde0e3250>)
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe4adab60 at 1bfde0e1fd0>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: wrap_outparam(<POINTER(IDispatch) ptr=0x1bfe4ad7880 at 1bfde0e21d0>)
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: GetBestInterface(<POINTER(IDispatch) ptr=0x1bfe4ad7880 at 1bfde0e21d0>)
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Does NOT implement IProvideClassInfo/IProvideClassInfo2
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe42c4530 at 1bfde0e11d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe4ad7880 at 1bfde0e2fd0>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._generate: GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Final result is <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad7880 at 1bfde0e11d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IDispatch) ptr=0x1bfe4ad7880 at 1bfde0e3050>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeInfo) ptr=0x1bfe42c4530 at 1bfde0e15d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeLib) ptr=0x1bfd2c49940 at 1bfde0e2fd0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IDispatch) ptr=0x1bfe4ad7880 at 1bfde0e21d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IEnumVARIANT) ptr=0x1bfe4adab60 at 1bfde0e3e50>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectTokens) ptr=0x1bfe4ad3480 at 1bfde0e3250>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad7880 at 1bfde0e11d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: wrap_outparam(<POINTER(ISpeechObjectToken) ptr=0x1bfe4ad77f0 at 1bfde0e11d0>)
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad77f0 at 1bfde0e11d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: wrap_outparam(<POINTER(IDispatch) ptr=0x1bfe4ad70a0 at 1bfde0e29d0>)
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: GetBestInterface(<POINTER(IDispatch) ptr=0x1bfe4ad70a0 at 1bfde0e29d0>)
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Does NOT implement IProvideClassInfo/IProvideClassInfo2
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe42c4530 at 1bfde0e3d50>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IUnknown) ptr=0x1bfe4ad70a0 at 1bfde0e3750>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._generate: GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
-[2026-03-12 05:09:19] [DEBUG] comtypes.client._managing: Final result is <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad70a0 at 1bfde0e3d50>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IDispatch) ptr=0x1bfe4ad70a0 at 1bfde0e2150>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeInfo) ptr=0x1bfe42c4530 at 1bfde0e26d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ITypeLib) ptr=0x1bfd2c49940 at 1bfde0e3750>
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IDispatch) ptr=0x1bfe4ad70a0 at 1bfde0e29d0>
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_VoiceChange called
-[2026-03-12 05:09:19] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechObjectToken) ptr=0x1bfe4ad70a0 at 1bfde0e3d50>
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Sentence called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:19] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:19] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:20] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:20] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:21] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:21] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:22] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Phoneme called
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:22] [DEBUG] comtypes._vtbl: unimplemented method _ISpeechVoiceEvents_Viseme called
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.AddRef() -> 2
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 1
-[2026-03-12 05:09:22] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(ISpeechVoice) ptr=0x1bfe4ac67c0 at 1bfde0e18d0>
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>.Release() -> 0
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: 0 active COM objects: Removed <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x000001BFD80AB010>
-[2026-03-12 05:09:22] [DEBUG] comtypes._comobject: Remaining: []
-[2026-03-12 05:09:22] [DEBUG] comtypes._post_coinit.unknwn: Release <POINTER(IConnectionPoint) ptr=0x1bfe4ac67c8 at 1bfde0e35d0>
-[2026-03-12 05:09:23] [INFO] src.audio.recorder: 🎤 Speak now...
-[2026-03-12 05:09:33] [INFO] __main__: KeyboardInterrupt — shutting down gracefully.
-[2026-03-12 05:09:33] [DEBUG] src.audio.wake_word: Wake word detector closed.
-[2026-03-12 05:09:33] [INFO] __main__: Wake word detector closed.
-[2026-03-12 05:09:33] [INFO] __main__: 🛑 Voice Agent AI shut down cleanly.
-[2026-03-12 05:09:33] [DEBUG] comtypes._post_coinit.unknwn: Calling CoUninitialize()
-[2026-03-12 05:09:33] [DEBUG] comtypes._post_coinit.unknwn: CoUninitialize() done.
-[2026-03-12 05:09:33] [DEBUG] httpcore.connection: close.started
-[2026-03-12 05:09:33] [DEBUG] httpcore.connection: close.complete
+[2026-06-05 20:55:43] [DEBUG] httpcore.connection: connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+[2026-06-05 20:55:43] [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x75714093fc80>
+[2026-06-05 20:55:43] [DEBUG] httpcore.connection: start_tls.started ssl_context=<ssl.SSLContext object at 0x7571406f9ed0> server_hostname='huggingface.co' timeout=None
+[2026-06-05 20:55:43] [DEBUG] httpcore.connection: start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7571407eadb0>
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: send_request_headers.complete
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: send_request_body.complete
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 05 Jun 2026 15:25:43 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"a26-HmoWbwIsK03KWoc6Dog3MVvmTvQ"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a22ea77-5746dbd95382acae0e00b41b;3e37fc1f-edaf-4570-af7f-2c47f512dad8'), (b'RateLimit', b'"api";r=499;t=137'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 a38de3710bfeff0774d21327d8559148.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'jTJadRfh04mEniFjfw1IOyNHHDHqqBGJbyACVIWFiT-8zk5kw8t2iQ==')])
+[2026-06-05 20:55:43] [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: receive_response_body.complete
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: response_closed.started
+[2026-06-05 20:55:43] [DEBUG] httpcore.http11: response_closed.complete
+[2026-06-05 20:55:45] [INFO] src.utils.audio_config: 🎙️ Audio: Using shared device [10]: 'pipewire'
+[2026-06-05 20:55:45] [INFO] src.utils.audio_config: ✅ Audio sharing enabled via PulseAudio/PipeWire (device=10)
+[2026-06-05 20:55:45] [INFO] __main__: ============================================================
+[2026-06-05 20:55:45] [INFO] __main__: 🤖  Voice Agent AI  —  Starting Up
+[2026-06-05 20:55:45] [INFO] __main__: ============================================================
+[2026-06-05 20:55:45] [INFO] src.audio.wake_word: Loading openWakeWord model for wake word: 'hey_jarvis'...
+[2026-06-05 20:55:45] [INFO] src.audio.wake_word: ✅ openWakeWord model loaded successfully.
+[2026-06-05 20:55:45] [INFO] src.audio.wake_word: 👂 Waiting for wake word 'hey_jarvis'...
+[2026-06-05 20:55:51] [INFO] src.audio.wake_word: ✅ Wake word detected! (score=0.97) Listening for command...
+[2026-06-05 20:55:51] [INFO] __main__: ✅ Active — speak your commands (silence = sleep)
+[2026-06-05 20:55:51] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 20:55:58] [INFO] src.audio.recorder: ✅ Recording saved (5.8s)
+[2026-06-05 20:55:59] [INFO] faster_whisper: Processing audio with duration 00:05.824
+[2026-06-05 20:55:59] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 20:56:03] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.72s
+[2026-06-05 20:56:03] [DEBUG] src.audio.speech_to_text: Transcription: 'just tell me what is the capital of France?'
+[2026-06-05 20:56:03] [INFO] src.core.assistant: User: just tell me what is the capital of France?
+[2026-06-05 20:56:03] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=0
+[2026-06-05 20:56:03] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 20:56:04] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 20:56:04] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "chat",\n   "argument": "The capital of France is Paris."\n}'
+[2026-06-05 20:56:04] [INFO] src.agent.agent_controller: Tool selected: 'chat'  arg='The capital of France is Paris.'
+[2026-06-05 20:56:04] [INFO] src.core.assistant: Assistant: The capital of France is Paris.
+[2026-06-05 20:56:04] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 20:56:09] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 20:56:15] [INFO] src.audio.recorder: ✅ Recording saved (5.8s)
+[2026-06-05 20:56:16] [INFO] faster_whisper: Processing audio with duration 00:05.760
+[2026-06-05 20:56:16] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 20:56:19] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.06s
+[2026-06-05 20:56:19] [DEBUG] src.audio.speech_to_text: Transcription: 'Okay, then what is the capital of a Maharashtra?'
+[2026-06-05 20:56:19] [INFO] src.core.assistant: User: Okay, then what is the capital of a Maharashtra?
+[2026-06-05 20:56:19] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=2
+[2026-06-05 20:56:19] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 20:56:20] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 20:56:20] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "chat",\n   "argument": "The capital of Maharashtra is Mumbai."\n}'
+[2026-06-05 20:56:20] [INFO] src.agent.agent_controller: Tool selected: 'chat'  arg='The capital of Maharashtra is Mumbai.'
+[2026-06-05 20:56:20] [INFO] src.core.assistant: Assistant: The capital of Maharashtra is Mumbai.
+[2026-06-05 20:56:20] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 20:56:25] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 20:56:30] [INFO] src.audio.recorder: ✅ Recording saved (3.7s)
+[2026-06-05 20:56:30] [INFO] faster_whisper: Processing audio with duration 00:03.680
+[2026-06-05 20:56:30] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 20:56:35] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.82s
+[2026-06-05 20:56:35] [DEBUG] src.audio.speech_to_text: Transcription: 'open the file explorer?'
+[2026-06-05 20:56:35] [INFO] src.core.assistant: User: open the file explorer?
+[2026-06-05 20:56:35] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=4
+[2026-06-05 20:56:35] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 20:56:35] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 20:56:35] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_app",\n   "argument": "explorer"\n}'
+[2026-06-05 20:56:35] [INFO] src.agent.agent_controller: Tool selected: 'open_app'  arg='explorer'
+[2026-06-05 20:56:35] [INFO] src.core.assistant: Assistant: Opening explorer
+[2026-06-05 20:56:35] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 20:56:39] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 20:56:46] [INFO] __main__: Forcing audio resource cleanup...
+[2026-06-05 20:56:46] [INFO] __main__: Received signal 2, shutting down.
+[2026-06-05 20:56:46] [DEBUG] src.audio.wake_word: WakeWordDetector closed.
+[2026-06-05 20:56:46] [INFO] __main__: Wake word detector closed.
+[2026-06-05 20:56:46] [INFO] __main__: 🛑 Voice Agent AI shut down cleanly.
+[2026-06-05 20:56:46] [DEBUG] httpcore.connection: close.started
+[2026-06-05 20:56:46] [DEBUG] httpcore.connection: close.complete
+[2026-06-05 21:00:36] [DEBUG] httpcore.connection: connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+[2026-06-05 21:00:36] [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x770e5d31fd10>
+[2026-06-05 21:00:36] [DEBUG] httpcore.connection: start_tls.started ssl_context=<ssl.SSLContext object at 0x770e5c15de50> server_hostname='huggingface.co' timeout=None
+[2026-06-05 21:00:36] [DEBUG] httpcore.connection: start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x770e5c7c36b0>
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: send_request_headers.complete
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: send_request_body.complete
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 05 Jun 2026 15:30:36 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"a26-HmoWbwIsK03KWoc6Dog3MVvmTvQ"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a22eb9c-2d910e0e7e49454152e09a85;4a1638e6-9ebb-4cda-929c-98f8e29b1274'), (b'RateLimit', b'"api";r=499;t=144'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 abf1eb055e021fa76f5b3cc60396ccc4.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'MQPRIe9O-B0pB5clzQ1h3jhg0uhbjDtOtU1-kODHSwxH1Bn5K4W0WQ==')])
+[2026-06-05 21:00:36] [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: receive_response_body.complete
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: response_closed.started
+[2026-06-05 21:00:36] [DEBUG] httpcore.http11: response_closed.complete
+[2026-06-05 21:00:37] [INFO] src.utils.audio_config: 🎙️ Audio: Using shared device [10]: 'pipewire'
+[2026-06-05 21:00:37] [INFO] src.utils.audio_config: ✅ Audio sharing enabled via PulseAudio/PipeWire (device=10)
+[2026-06-05 21:00:37] [INFO] __main__: ============================================================
+[2026-06-05 21:00:37] [INFO] __main__: 🤖  Voice Agent AI  —  Starting Up
+[2026-06-05 21:00:37] [INFO] __main__: ============================================================
+[2026-06-05 21:00:37] [INFO] src.audio.wake_word: Loading openWakeWord model for wake word: 'hey_jarvis'...
+[2026-06-05 21:00:38] [INFO] src.audio.wake_word: ✅ openWakeWord model loaded successfully.
+[2026-06-05 21:00:38] [INFO] src.audio.wake_word: 👂 Waiting for wake word 'hey_jarvis'...
+[2026-06-05 21:00:43] [INFO] src.audio.wake_word: ✅ Wake word detected! (score=0.59) Listening for command...
+[2026-06-05 21:00:44] [INFO] __main__: ✅ Active — speak your commands (silence = sleep)
+[2026-06-05 21:00:44] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:00:48] [INFO] src.audio.recorder: ✅ Recording saved (4.2s)
+[2026-06-05 21:00:49] [INFO] faster_whisper: Processing audio with duration 00:04.160
+[2026-06-05 21:00:49] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:00:53] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.72s
+[2026-06-05 21:00:53] [DEBUG] src.audio.speech_to_text: Transcription: 'Go and search for Instagram'
+[2026-06-05 21:00:53] [INFO] src.core.assistant: User: Go and search for Instagram
+[2026-06-05 21:00:53] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=0
+[2026-06-05 21:00:53] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:00:54] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:00:54] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "instagram"\n}'
+[2026-06-05 21:00:54] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='instagram'
+[2026-06-05 21:00:54] [INFO] src.core.assistant: Assistant: Opening instagram.com
+[2026-06-05 21:00:54] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:00:59] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:01:06] [INFO] src.audio.recorder: ✅ Recording saved (4.3s)
+[2026-06-05 21:01:06] [INFO] faster_whisper: Processing audio with duration 00:04.320
+[2026-06-05 21:01:06] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:01:12] [DEBUG] src.audio.speech_to_text: Whisper latency: 5.72s
+[2026-06-05 21:01:12] [DEBUG] src.audio.speech_to_text: Transcription: 'Okay, so open the Facebook'
+[2026-06-05 21:01:12] [INFO] src.core.assistant: User: Okay, so open the Facebook
+[2026-06-05 21:01:12] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=2
+[2026-06-05 21:01:12] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:01:12] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:01:12] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "facebook.com"\n}'
+[2026-06-05 21:01:12] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='facebook.com'
+[2026-06-05 21:01:12] [INFO] src.core.assistant: Assistant: Opening facebook.com
+[2026-06-05 21:01:12] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:01:16] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:01:20] [INFO] src.audio.recorder: ✅ Recording saved (2.8s)
+[2026-06-05 21:01:20] [INFO] faster_whisper: Processing audio with duration 00:02.784
+[2026-06-05 21:01:20] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:01:24] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.44s
+[2026-06-05 21:01:24] [DEBUG] src.audio.speech_to_text: Transcription: 'Open WhatsApp'
+[2026-06-05 21:01:24] [INFO] src.core.assistant: User: Open WhatsApp
+[2026-06-05 21:01:24] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=4
+[2026-06-05 21:01:24] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:01:25] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:01:25] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_app",\n   "argument": "whatsapp"\n}'
+[2026-06-05 21:01:25] [INFO] src.agent.agent_controller: Tool selected: 'open_app'  arg='whatsapp'
+[2026-06-05 21:01:25] [INFO] src.core.assistant: Assistant: Opening whatsapp
+[2026-06-05 21:01:25] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:01:28] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:01:38] [INFO] src.audio.recorder: ✅ Recording saved (6.2s)
+[2026-06-05 21:01:38] [INFO] faster_whisper: Processing audio with duration 00:06.208
+[2026-06-05 21:01:38] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:01:43] [DEBUG] src.audio.speech_to_text: Whisper latency: 5.36s
+[2026-06-05 21:01:43] [DEBUG] src.audio.speech_to_text: Transcription: "I guess it doesn't open the whatsapp. open whatsapp on desktop?"
+[2026-06-05 21:01:43] [INFO] src.core.assistant: User: I guess it doesn't open the whatsapp. open whatsapp on desktop?
+[2026-06-05 21:01:43] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=6
+[2026-06-05 21:01:43] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:01:44] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:01:44] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_app",\n   "argument": "whatsapp"\n}'
+[2026-06-05 21:01:44] [INFO] src.agent.agent_controller: Tool selected: 'open_app'  arg='whatsapp'
+[2026-06-05 21:01:44] [INFO] src.core.assistant: Assistant: Opening whatsapp
+[2026-06-05 21:01:44] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:01:47] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:01:53] [INFO] src.audio.recorder: ✅ Recording saved (4.2s)
+[2026-06-05 21:01:53] [INFO] faster_whisper: Processing audio with duration 00:04.192
+[2026-06-05 21:01:53] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:01:57] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.32s
+[2026-06-05 21:01:57] [DEBUG] src.audio.speech_to_text: Transcription: 'open whatsapp website'
+[2026-06-05 21:01:57] [INFO] src.core.assistant: User: open whatsapp website
+[2026-06-05 21:01:57] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=8
+[2026-06-05 21:01:57] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:01:57] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:01:57] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "web.whatsapp.com"\n}'
+[2026-06-05 21:01:57] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='web.whatsapp.com'
+[2026-06-05 21:01:58] [INFO] src.core.assistant: Assistant: Opening web.whatsapp.com
+[2026-06-05 21:01:58] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:02:03] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:02:13] [INFO] src.audio.recorder: ✅ Recording saved (6.5s)
+[2026-06-05 21:02:13] [INFO] faster_whisper: Processing audio with duration 00:06.528
+[2026-06-05 21:02:13] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:02:19] [DEBUG] src.audio.speech_to_text: Whisper latency: 6.20s
+[2026-06-05 21:02:19] [DEBUG] src.audio.speech_to_text: Transcription: 'or just search for twitter which is now x'
+[2026-06-05 21:02:19] [INFO] src.core.assistant: User: or just search for twitter which is now x
+[2026-06-05 21:02:19] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=10
+[2026-06-05 21:02:19] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:02:19] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:02:19] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "twitter.com"\n}'
+[2026-06-05 21:02:19] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='twitter.com'
+[2026-06-05 21:02:20] [INFO] src.core.assistant: Assistant: Opening twitter.com
+[2026-06-05 21:02:20] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:02:24] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:02:31] [INFO] src.audio.recorder: ✅ Recording saved (5.0s)
+[2026-06-05 21:02:31] [INFO] faster_whisper: Processing audio with duration 00:04.960
+[2026-06-05 21:02:31] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:02:36] [DEBUG] src.audio.speech_to_text: Whisper latency: 5.51s
+[2026-06-05 21:02:36] [DEBUG] src.audio.speech_to_text: Transcription: "Hey, you're working great, so bye-bye."
+[2026-06-05 21:02:36] [INFO] src.core.assistant: User: Hey, you're working great, so bye-bye.
+[2026-06-05 21:02:36] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=12
+[2026-06-05 21:02:36] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:02:37] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:02:37] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "chat",\n   "argument": "Goodbye, have a great day!"\n}'
+[2026-06-05 21:02:37] [INFO] src.agent.agent_controller: Tool selected: 'chat'  arg='Goodbye, have a great day!'
+[2026-06-05 21:02:37] [INFO] src.core.assistant: Assistant: Goodbye, have a great day!
+[2026-06-05 21:02:37] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:02:41] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:02:51] [WARNING] src.audio.recorder: Recording timed out — no speech heard.
+[2026-06-05 21:02:52] [INFO] __main__: 💤 No speech — returning to sleep mode.
+[2026-06-05 21:02:52] [INFO] src.audio.wake_word: 👂 Waiting for wake word 'hey_jarvis'...
+[2026-06-05 21:03:05] [INFO] src.audio.wake_word: ✅ Wake word detected! (score=0.74) Listening for command...
+[2026-06-05 21:03:05] [INFO] __main__: ✅ Active — speak your commands (silence = sleep)
+[2026-06-05 21:03:05] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:03:11] [INFO] src.audio.recorder: ✅ Recording saved (3.6s)
+[2026-06-05 21:03:11] [INFO] faster_whisper: Processing audio with duration 00:03.616
+[2026-06-05 21:03:11] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:03:16] [DEBUG] src.audio.speech_to_text: Whisper latency: 5.27s
+[2026-06-05 21:03:16] [DEBUG] src.audio.speech_to_text: Transcription: 'Open Claude'
+[2026-06-05 21:03:16] [INFO] src.core.assistant: User: Open Claude
+[2026-06-05 21:03:16] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=14
+[2026-06-05 21:03:16] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:03:16] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:03:16] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_app",\n   "argument": "Claude"\n}'
+[2026-06-05 21:03:16] [INFO] src.agent.agent_controller: Tool selected: 'open_app'  arg='Claude'
+[2026-06-05 21:03:16] [INFO] src.core.assistant: Assistant: Opening Claude
+[2026-06-05 21:03:16] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:03:20] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:03:28] [INFO] src.audio.recorder: ✅ Recording saved (5.2s)
+[2026-06-05 21:03:28] [INFO] faster_whisper: Processing audio with duration 00:05.248
+[2026-06-05 21:03:28] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:03:33] [DEBUG] src.audio.speech_to_text: Whisper latency: 5.75s
+[2026-06-05 21:03:33] [DEBUG] src.audio.speech_to_text: Transcription: 'Basically I said open cloud in a web browser'
+[2026-06-05 21:03:33] [INFO] src.core.assistant: User: Basically I said open cloud in a web browser
+[2026-06-05 21:03:33] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=16
+[2026-06-05 21:03:33] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:03:34] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:03:34] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "https://cloud.google.com/"\n}'
+[2026-06-05 21:03:34] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='https://cloud.google.com/'
+[2026-06-05 21:03:35] [INFO] src.core.assistant: Assistant: Opening cloud.google.com/
+[2026-06-05 21:03:35] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:03:39] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:03:46] [INFO] src.audio.recorder: ✅ Recording saved (4.9s)
+[2026-06-05 21:03:46] [INFO] faster_whisper: Processing audio with duration 00:04.896
+[2026-06-05 21:03:46] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:03:51] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.85s
+[2026-06-05 21:03:51] [DEBUG] src.audio.speech_to_text: Transcription: 'I started open cloud in Google'
+[2026-06-05 21:03:51] [INFO] src.core.assistant: User: I started open cloud in Google
+[2026-06-05 21:03:51] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=18
+[2026-06-05 21:03:51] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:03:51] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:03:51] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "https://drive.google.com/"\n}'
+[2026-06-05 21:03:51] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='https://drive.google.com/'
+[2026-06-05 21:03:51] [INFO] src.core.assistant: Assistant: Opening drive.google.com/
+[2026-06-05 21:03:51] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:03:57] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:04:05] [INFO] src.audio.recorder: ✅ Recording saved (6.6s)
+[2026-06-05 21:04:05] [INFO] faster_whisper: Processing audio with duration 00:06.592
+[2026-06-05 21:04:05] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:04:11] [DEBUG] src.audio.speech_to_text: Whisper latency: 6.48s
+[2026-06-05 21:04:11] [DEBUG] src.audio.speech_to_text: Transcription: 'I want that just open clod in website'
+[2026-06-05 21:04:11] [INFO] src.core.assistant: User: I want that just open clod in website
+[2026-06-05 21:04:11] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=20
+[2026-06-05 21:04:11] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:04:11] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:04:11] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "cloud.google.com"\n}'
+[2026-06-05 21:04:11] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='cloud.google.com'
+[2026-06-05 21:04:12] [INFO] src.core.assistant: Assistant: Opening cloud.google.com
+[2026-06-05 21:04:12] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:04:16] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:04:22] [INFO] src.audio.recorder: ✅ Recording saved (5.0s)
+[2026-06-05 21:04:23] [INFO] faster_whisper: Processing audio with duration 00:04.992
+[2026-06-05 21:04:23] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:04:27] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.76s
+[2026-06-05 21:04:27] [DEBUG] src.audio.speech_to_text: Transcription: 'open claw in chrome'
+[2026-06-05 21:04:27] [INFO] src.core.assistant: User: open claw in chrome
+[2026-06-05 21:04:27] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=20
+[2026-06-05 21:04:27] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:04:27] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:04:27] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "cloud.google.com"\n}'
+[2026-06-05 21:04:27] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='cloud.google.com'
+[2026-06-05 21:04:28] [INFO] src.core.assistant: Assistant: Opening cloud.google.com
+[2026-06-05 21:04:28] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:04:32] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:04:37] [INFO] src.audio.recorder: ✅ Recording saved (4.3s)
+[2026-06-05 21:04:37] [INFO] faster_whisper: Processing audio with duration 00:04.288
+[2026-06-05 21:04:37] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:04:43] [DEBUG] src.audio.speech_to_text: Whisper latency: 5.39s
+[2026-06-05 21:04:43] [DEBUG] src.audio.speech_to_text: Transcription: "I guess you didn't hear that, I said Claude."
+[2026-06-05 21:04:43] [INFO] src.core.assistant: User: I guess you didn't hear that, I said Claude.
+[2026-06-05 21:04:43] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=20
+[2026-06-05 21:04:43] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:04:43] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:04:43] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_app",\n   "argument": "Claude"\n}'
+[2026-06-05 21:04:43] [INFO] src.agent.agent_controller: Tool selected: 'open_app'  arg='Claude'
+[2026-06-05 21:04:43] [INFO] src.core.assistant: Assistant: Opening Claude
+[2026-06-05 21:04:43] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:04:47] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:04:53] [INFO] __main__: Forcing audio resource cleanup...
+[2026-06-05 21:04:53] [INFO] __main__: Received signal 2, shutting down.
+[2026-06-05 21:04:53] [DEBUG] src.audio.wake_word: WakeWordDetector closed.
+[2026-06-05 21:04:53] [INFO] __main__: Wake word detector closed.
+[2026-06-05 21:04:53] [INFO] __main__: 🛑 Voice Agent AI shut down cleanly.
+[2026-06-05 21:04:53] [DEBUG] httpcore.connection: close.started
+[2026-06-05 21:04:53] [DEBUG] httpcore.connection: close.complete
+[2026-06-05 21:06:52] [DEBUG] httpcore.connection: connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+[2026-06-05 21:06:52] [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x770eb23b29f0>
+[2026-06-05 21:06:52] [DEBUG] httpcore.connection: start_tls.started ssl_context=<ssl.SSLContext object at 0x770eb1629dd0> server_hostname='huggingface.co' timeout=None
+[2026-06-05 21:06:52] [DEBUG] httpcore.connection: start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x770f4bfe2c00>
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: send_request_headers.complete
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: send_request_body.complete
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 05 Jun 2026 15:36:52 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"a26-HmoWbwIsK03KWoc6Dog3MVvmTvQ"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a22ed14-2c6a6a101ed5bdbc1e353d7c;d0e557b5-d17a-4316-82d4-7333b2a28195'), (b'RateLimit', b'"api";r=499;t=68'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 34510ff378cf0a86663a3727f945e836.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'mhti6B2qlZRqWIqS0CcVtSzZXLjw0Jjs3mCgfE8EyWyfmerB96lJPg==')])
+[2026-06-05 21:06:52] [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: receive_response_body.complete
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: response_closed.started
+[2026-06-05 21:06:52] [DEBUG] httpcore.http11: response_closed.complete
+[2026-06-05 21:06:54] [INFO] src.utils.audio_config: 🎙️ Audio: Using shared device [10]: 'pipewire'
+[2026-06-05 21:06:54] [INFO] src.utils.audio_config: ✅ Audio sharing enabled via PulseAudio/PipeWire (device=10)
+[2026-06-05 21:06:54] [INFO] __main__: ============================================================
+[2026-06-05 21:06:54] [INFO] __main__: 🤖  Voice Agent AI  —  Starting Up
+[2026-06-05 21:06:54] [INFO] __main__: ============================================================
+[2026-06-05 21:06:54] [INFO] src.audio.wake_word: Loading openWakeWord model for wake word: 'hey_jarvis'...
+[2026-06-05 21:06:54] [INFO] src.audio.wake_word: ✅ openWakeWord model loaded successfully.
+[2026-06-05 21:06:54] [INFO] src.audio.wake_word: 👂 Waiting for wake word 'hey_jarvis'...
+[2026-06-05 21:06:57] [INFO] src.audio.wake_word: ✅ Wake word detected! (score=0.84) Listening for command...
+[2026-06-05 21:06:57] [INFO] __main__: ✅ Active — speak your commands (silence = sleep)
+[2026-06-05 21:06:57] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:07:00] [INFO] src.audio.recorder: ✅ Recording saved (2.6s)
+[2026-06-05 21:07:01] [INFO] faster_whisper: Processing audio with duration 00:02.624
+[2026-06-05 21:07:01] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:07:05] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.50s
+[2026-06-05 21:07:05] [DEBUG] src.audio.speech_to_text: Transcription: 'open clod'
+[2026-06-05 21:07:05] [INFO] src.core.assistant: User: open clod
+[2026-06-05 21:07:05] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=0
+[2026-06-05 21:07:05] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:07:05] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:07:05] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "chat",\n   "argument": "I\'m sorry, I didn\'t catch that. Could you repeat it?"\n}'
+[2026-06-05 21:07:05] [INFO] src.agent.agent_controller: Tool selected: 'chat'  arg="I'm sorry, I didn't catch that. Could you repeat it?"
+[2026-06-05 21:07:05] [INFO] src.core.assistant: Assistant: I'm sorry, I didn't catch that. Could you repeat it?
+[2026-06-05 21:07:06] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:07:12] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:07:17] [INFO] src.audio.recorder: ✅ Recording saved (4.2s)
+[2026-06-05 21:07:17] [INFO] faster_whisper: Processing audio with duration 00:04.224
+[2026-06-05 21:07:17] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:07:22] [DEBUG] src.audio.speech_to_text: Whisper latency: 5.06s
+[2026-06-05 21:07:22] [DEBUG] src.audio.speech_to_text: Transcription: 'I said, open Claude AI.'
+[2026-06-05 21:07:22] [INFO] src.core.assistant: User: I said, open Claude AI.
+[2026-06-05 21:07:22] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=2
+[2026-06-05 21:07:22] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:07:23] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:07:23] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_app",\n   "argument": "Claude"\n}'
+[2026-06-05 21:07:23] [INFO] src.agent.agent_controller: Tool selected: 'open_app'  arg='Claude'
+[2026-06-05 21:07:23] [INFO] src.core.assistant: Assistant: App 'Claude' does not appear to be installed on your system. Should I open the website version instead?
+[2026-06-05 21:07:23] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:07:32] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:07:35] [INFO] src.audio.recorder: ✅ Recording saved (3.0s)
+[2026-06-05 21:07:35] [INFO] faster_whisper: Processing audio with duration 00:02.976
+[2026-06-05 21:07:35] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:07:40] [DEBUG] src.audio.speech_to_text: Whisper latency: 5.07s
+[2026-06-05 21:07:40] [DEBUG] src.audio.speech_to_text: Transcription: 'Okay, you can open it.'
+[2026-06-05 21:07:40] [INFO] src.core.assistant: User: Okay, you can open it.
+[2026-06-05 21:07:40] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=4
+[2026-06-05 21:07:40] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:07:40] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:07:40] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "https://www.claude.ai/"\n}'
+[2026-06-05 21:07:40] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='https://www.claude.ai/'
+[2026-06-05 21:07:41] [INFO] src.core.assistant: Assistant: Opening www.claude.ai/
+[2026-06-05 21:07:41] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:07:46] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:07:56] [INFO] src.audio.recorder: ✅ Recording saved (6.4s)
+[2026-06-05 21:07:57] [INFO] faster_whisper: Processing audio with duration 00:06.368
+[2026-06-05 21:07:57] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:08:03] [DEBUG] src.audio.speech_to_text: Whisper latency: 6.18s
+[2026-06-05 21:08:03] [DEBUG] src.audio.speech_to_text: Transcription: 'Okay, just open Ghana app?'
+[2026-06-05 21:08:03] [INFO] src.core.assistant: User: Okay, just open Ghana app?
+[2026-06-05 21:08:03] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=6
+[2026-06-05 21:08:03] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:08:03] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:08:03] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_app",\n   "argument": "Ghana"\n}'
+[2026-06-05 21:08:03] [INFO] src.agent.agent_controller: Tool selected: 'open_app'  arg='Ghana'
+[2026-06-05 21:08:03] [INFO] src.core.assistant: Assistant: App 'Ghana' does not appear to be installed on your system. Should I open the website version instead?
+[2026-06-05 21:08:03] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:08:12] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:08:15] [INFO] src.audio.recorder: ✅ Recording saved (2.8s)
+[2026-06-05 21:08:15] [INFO] faster_whisper: Processing audio with duration 00:02.816
+[2026-06-05 21:08:15] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 21:08:20] [DEBUG] src.audio.speech_to_text: Whisper latency: 4.61s
+[2026-06-05 21:08:20] [DEBUG] src.audio.speech_to_text: Transcription: 'Yes!'
+[2026-06-05 21:08:20] [INFO] src.core.assistant: User: Yes!
+[2026-06-05 21:08:20] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=8
+[2026-06-05 21:08:20] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 21:08:20] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 21:08:20] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "open_website",\n   "argument": "https://touringghana.com/"\n}'
+[2026-06-05 21:08:20] [INFO] src.agent.agent_controller: Tool selected: 'open_website'  arg='https://touringghana.com/'
+[2026-06-05 21:08:20] [INFO] src.core.assistant: Assistant: Opening touringghana.com/
+[2026-06-05 21:08:20] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 21:08:25] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 21:08:31] [INFO] __main__: Forcing audio resource cleanup...
+[2026-06-05 21:08:31] [INFO] __main__: Received signal 2, shutting down.
+[2026-06-05 21:08:31] [DEBUG] src.audio.wake_word: WakeWordDetector closed.
+[2026-06-05 21:08:31] [INFO] __main__: Wake word detector closed.
+[2026-06-05 21:08:31] [INFO] __main__: 🛑 Voice Agent AI shut down cleanly.
+[2026-06-05 21:08:31] [DEBUG] httpcore.connection: close.started
+[2026-06-05 21:08:31] [DEBUG] httpcore.connection: close.complete

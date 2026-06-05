@@ -13,8 +13,8 @@ env/
 # Environment / secrets
 .env
 
-# Porcupine model (user-specific)
-*.ppn
+# Database
+models/
 
 # Recorded audio (transient files)
 recordings/*.wav
@@ -30,3 +30,6 @@ faster_whisper_models/
 # OS
 Thumbs.db
 .DS_Store
+
+# Logs
+logs/
