@@ -5,15 +5,15 @@ Agentic AI is a modular, privacy-focused voice assistant powered by local LLMs a
 ## 🚀 Key Features
 
 ### 🎙️ Advanced Audio Stack
-- **Wake Word Detection**: Powered by `Porcupine` for ultra-low latency activation.
+- **Wake Word Detection**: Powered by `openWakeWord` for ultra-low latency, offline activation without API keys.
 - **High-Accuracy STT**: Utilizes `faster-whisper` for fast and reliable speech recognition.
-- **Voice Activity Detection (VAD)**: Integrated `Silero VAD` to handle noisy environments.
+- **Voice Activity Detection (VAD)**: Integrated `Silero VAD` to handle noisy environments robustly.
 - **Noise Reduction**: Pre-processes audio to remove background hum and interference.
 
 ### 🧠 Intelligent Brain
-- **Local LLM Integration**: Powered by `Ollama`, ensuring your data stays on your machine.
-- **Conversation Memory**: Maintains stateful interactions with a persistent SQLite-backed memory system.
-- **Smart Tool Routing**: Automatically identifies when a user request requires a system tool vs. a conversational response.
+- **Cloud LLM Integration**: Powered by Groq's high-speed API (Llama-3.3-70B), ensuring lightning-fast response times.
+- **Conversation Memory**: Maintains stateful interactions with a context-aware history system.
+- **Smart Tool Routing**: Automatically identifies when a user request requires a system tool vs. a conversational response using JSON-enforced prompts.
 
 ### 🛠️ Desktop & Cloud Tools
 - **Productivity**: Create and read local notes, set reminders, and manage your clipboard.
@@ -38,22 +38,18 @@ Agentic AI/
 
 ## 🛠️ Technical Stack
 
-- **Lanuage**: Python 3.11+
-- **AI Models**: Ollama (LLM), Whisper (STT), Porcupine (Wake Word)
-- **Audio**: Sounddevice, Pycaw, Silero-VAD
-- **System**: Pillow (Screenshots), ddgs (Web Search)
+- **Language**: Python 3.11+
+- **AI Models**: Groq (Llama-3.3-70B), Whisper (STT), openWakeWord (Wake Word)
+- **Audio Stack**: sounddevice, edge-tts, Silero-VAD
+- **System Automation**: Pillow (Screenshots), ddgs (Web Search)
 
 ## 📋 Prerequisites
 
 Before you begin, ensure you have the following installed and configured:
 
-1.  **Ollama**: [Download Ollama](https://ollama.com/download) (Required for the local "brain").
-    - After installing, run this in your terminal to get the default model:
-      ```bash
-      ollama pull qwen2.5:7b
-      ```
-2.  **Picovoice Access Key**: [Get a free key here](https://console.picovoice.ai/) (Required for wake-word detection).
-3.  **Python 3.11+**: [Download Python](https://www.python.org/downloads/).
+1.  **Groq API Key**: [Get a free key here](https://console.groq.com/keys) (Required for the assistant's brain).
+2.  **Python 3.11+**: [Download Python](https://www.python.org/downloads/).
+3.  **Linux Dependencies (Optional)**: If you use Linux, ensure `wpctl` or `pactl` is installed for volume control, and `xclip` or `xsel` for clipboard functionality.
 
 ## 🔧 Installation
 
@@ -75,7 +71,12 @@ Before you begin, ensure you have the following installed and configured:
    ```
 
 4. **Configure Environment**:
-   Create a `.env` file with your specific API keys or local configurations.
+   Create a `.env` file in the root directory and add your Groq API key:
+   ```env
+   GROQ_API_KEY=your_api_key_here
+   EMAIL_ADDRESS=your_email@example.com
+   EMAIL_PASSWORD=your_app_password
+   ```
 
 ## 🎮 Usage
 
