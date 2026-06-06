@@ -397,3 +397,50 @@
 [2026-06-05 21:08:31] [INFO] __main__: 🛑 Voice Agent AI shut down cleanly.
 [2026-06-05 21:08:31] [DEBUG] httpcore.connection: close.started
 [2026-06-05 21:08:31] [DEBUG] httpcore.connection: close.complete
+[2026-06-05 22:19:39] [DEBUG] httpcore.connection: connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+[2026-06-05 22:19:39] [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7b4006a2a0c0>
+[2026-06-05 22:19:39] [DEBUG] httpcore.connection: start_tls.started ssl_context=<ssl.SSLContext object at 0x7b40066a6150> server_hostname='huggingface.co' timeout=None
+[2026-06-05 22:19:39] [DEBUG] httpcore.connection: start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7b400753d7c0>
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: send_request_headers.complete
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: send_request_body.complete
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 05 Jun 2026 16:49:39 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"a26-HmoWbwIsK03KWoc6Dog3MVvmTvQ"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a22fe23-7675fef36eec6f7a210ca713;48484bc3-cb27-40a6-846d-1c58eca9e290'), (b'RateLimit', b'"api";r=494;t=201'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 34510ff378cf0a86663a3727f945e836.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'SkPZHyImFsshpX-mS4KJkzzsCOVLKK7KXevuRurbxTvT4AePlBF0-g==')])
+[2026-06-05 22:19:39] [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: receive_response_body.complete
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: response_closed.started
+[2026-06-05 22:19:39] [DEBUG] httpcore.http11: response_closed.complete
+[2026-06-05 22:19:40] [INFO] src.utils.audio_config: 🎙️ Audio: Using shared device [10]: 'pipewire'
+[2026-06-05 22:19:40] [INFO] src.utils.audio_config: ✅ Audio sharing enabled via PulseAudio/PipeWire (device=10)
+[2026-06-05 22:19:40] [INFO] __main__: ============================================================
+[2026-06-05 22:19:40] [INFO] __main__: 🤖  Voice Agent AI  —  Starting Up
+[2026-06-05 22:19:40] [INFO] __main__: ============================================================
+[2026-06-05 22:19:40] [INFO] src.audio.wake_word: Loading openWakeWord model for wake word: 'hey_jarvis'...
+[2026-06-05 22:19:41] [INFO] src.audio.wake_word: ✅ openWakeWord model loaded successfully.
+[2026-06-05 22:19:41] [INFO] src.audio.wake_word: 👂 Waiting for wake word 'hey_jarvis'...
+[2026-06-05 22:20:11] [INFO] src.audio.wake_word: ✅ Wake word detected! (score=0.81) Listening for command...
+[2026-06-05 22:20:11] [INFO] __main__: ✅ Active — speak your commands (silence = sleep)
+[2026-06-05 22:20:11] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 22:20:15] [INFO] src.audio.recorder: ✅ Recording saved (2.9s)
+[2026-06-05 22:20:16] [INFO] faster_whisper: Processing audio with duration 00:02.944
+[2026-06-05 22:20:16] [DEBUG] faster_whisper: Processing segment at 00:00.000
+[2026-06-05 22:20:22] [DEBUG] src.audio.speech_to_text: Whisper latency: 6.33s
+[2026-06-05 22:20:22] [DEBUG] src.audio.speech_to_text: Transcription: "What's the day now?"
+[2026-06-05 22:20:22] [INFO] src.core.assistant: User: What's the day now?
+[2026-06-05 22:20:22] [DEBUG] src.brain.llm_engine: LLM request — model=llama-3.3-70b-versatile, history_len=0
+[2026-06-05 22:20:22] [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): api.groq.com:443
+[2026-06-05 22:20:22] [DEBUG] urllib3.connectionpool: https://api.groq.com:443 "POST /openai/v1/chat/completions HTTP/1.1" 200 None
+[2026-06-05 22:20:22] [DEBUG] src.brain.llm_engine: LLM response: '{\n  "tool": "get_date",\n   "argument": ""\n}'
+[2026-06-05 22:20:22] [INFO] src.agent.agent_controller: Tool selected: 'get_date'  arg=''
+[2026-06-05 22:20:22] [INFO] src.core.assistant: Assistant: Today is Friday, June 5th, 2026.
+[2026-06-05 22:20:23] [DEBUG] asyncio: Using selector: EpollSelector
+[2026-06-05 22:20:28] [INFO] src.audio.recorder: 🎤 Speak now...
+[2026-06-05 22:20:28] [INFO] __main__: Forcing audio resource cleanup...
+[2026-06-05 22:20:28] [INFO] __main__: Received signal 2, shutting down.
+[2026-06-05 22:20:28] [DEBUG] src.audio.wake_word: WakeWordDetector closed.
+[2026-06-05 22:20:28] [INFO] __main__: Wake word detector closed.
+[2026-06-05 22:20:28] [INFO] __main__: 🛑 Voice Agent AI shut down cleanly.
+[2026-06-05 22:20:28] [DEBUG] httpcore.connection: close.started
+[2026-06-05 22:20:28] [DEBUG] httpcore.connection: close.complete

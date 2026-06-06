@@ -45,6 +45,7 @@ def play_beep(frequency: int, duration_ms: int) -> None:
 
     # Cross-platform fallback using sounddevice & numpy
     try:
+        # pyrefly: ignore [missing-import]
         import sounddevice as sd
         import numpy as np
         sample_rate = 44100
@@ -71,4 +72,4 @@ def play_beep(frequency: int, duration_ms: int) -> None:
         sys.stdout.write("\a")
         sys.stdout.flush()
 
-
+

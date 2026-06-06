@@ -1,0 +1,10 @@
+supabase>=2.3.0
+groq>=0.4.2
+faster-whisper>=0.10.0
+edge-tts>=6.1.9
+openwakeword
+sounddevice>=0.4.6
+numpy>=1.26.0
+sentence-transformers>=2.3.1
+pygame>=2.5.2
+soundfile>=0.12.1
